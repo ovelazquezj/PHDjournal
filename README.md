@@ -1,5 +1,7 @@
 # PHDjournal
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25402336.svg)](https://doi.org/10.5281/zenodo.25402336)
+
 **[English](README.md) · [Español](README.es.md)**
 
 A desktop research feed that finds new papers in your field twice a day,
